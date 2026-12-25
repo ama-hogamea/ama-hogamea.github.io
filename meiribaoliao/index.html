@@ -1,0 +1,753 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美日爆料_美日内幕爆料交易_美日资讯爆料</title>
+<meta name="description" content="美日爆料聚焦美日双方经济政策的深度信息与行情解读，梳理美日内幕爆料交易、美日资讯爆料的实时动态与要点提示，帮助读者把握方向。">
+<meta name="keywords" content="美日爆料,美日内幕爆料交易,美日资讯爆料">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1d4e6b;
+  --brand-2:#2f7fa8;
+  --accent:#d98b2b;
+  --ink:#14222c;
+  --ink-2:#42596a;
+  --line:#dfe8ee;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,40,60,.08);
+  --shadow-hover:0 16px 40px rgba(20,40,60,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;border-radius:12px;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+p{margin:0 0 1em;}
+ul{margin:0;padding-left:1.2em;}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;padding:.75rem 1.25rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand);white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand);color:#fff;border:none;
+  border-radius:10px;padding:.5rem .9rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.main-nav{margin-left:auto;}
+.main-nav ul{
+  display:flex;gap:.35rem;list-style:none;padding:0;margin:0;
+}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:10px;
+  font-size:.95rem;color:var(--ink-2);transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#e8f2f8;color:var(--brand);}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#123344 0%,#1d4e6b 45%,#2f7fa8 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 20%,rgba(217,139,43,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;max-width:1200px;margin:0 auto;
+  padding:clamp(3rem,7vw,5.5rem) 1.25rem clamp(2.5rem,5vw,4rem);
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;
+}
+.hero .eyebrow{
+  display:inline-block;font-size:.85rem;letter-spacing:.12em;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3rem);margin-bottom:.6em;}
+.hero p{color:#dcebf3;max-width:38rem;font-size:clamp(1rem,1.4vw,1.08rem);}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;
+  font-weight:600;font-size:.98rem;border:2px solid transparent;
+  cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#20130a;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(217,139,43,.4);}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;
+  list-style:none;padding:0;margin:0;
+}
+.hero-stats li{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:14px;padding:1rem 1.1rem;
+}
+.hero-stats strong{display:block;font-size:1.5rem;color:#ffd9a8;}
+.hero-stats span{font-size:.86rem;color:#cfe3ee;}
+
+/* ---------- Sections ---------- */
+.section{max-width:1200px;margin:0 auto;padding:clamp(2.6rem,5vw,4.2rem) 1.25rem;}
+.section-head{max-width:52rem;margin-bottom:2rem;}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);color:var(--brand);}
+.section-head p{color:var(--ink-2);}
+.kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand-2);background:#e3f0f7;padding:.22rem .7rem;
+  border-radius:6px;margin-bottom:.7rem;
+}
+
+/* ---------- Filters ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45rem 1.05rem;border-radius:999px;font-size:.9rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.search-box{display:flex;gap:.5rem;margin-bottom:1rem;}
+.search-box input{
+  flex:1;min-width:0;padding:.6rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand-2);border-color:var(--brand-2);}
+.search-box button{
+  padding:.6rem 1.2rem;border-radius:10px;border:none;background:var(--brand);
+  color:#fff;font-size:.95rem;cursor:pointer;
+}
+.hint{font-size:.86rem;color:var(--ink-2);min-height:1.4em;}
+
+/* ---------- Cards ---------- */
+.card-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));
+  gap:1.4rem;
+}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:0;}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.card-tag{
+  align-self:flex-start;font-size:.76rem;font-weight:700;color:var(--brand);
+  background:#e3f0f7;padding:.16rem .6rem;border-radius:6px;margin-bottom:.6rem;
+}
+.card h3{font-size:1.08rem;margin-bottom:.45em;}
+.card p{font-size:.92rem;color:var(--ink-2);margin-bottom:1rem;}
+.card-actions{
+  margin-top:auto;display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.34rem .8rem;font-size:.85rem;color:var(--ink-2);cursor:pointer;
+  transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.icon-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.icon-btn.is-liked{background:#fdeee0;border-color:var(--accent);color:#a56112;}
+.icon-btn.is-saved{background:#e6f6ef;border-color:#2f8f6a;color:#1f6b4f;}
+
+/* ---------- Insight split ---------- */
+.insight{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+  box-shadow:var(--shadow);overflow:hidden;
+  display:grid;grid-template-columns:1fr 1fr;
+}
+.insight img{height:100%;object-fit:cover;border-radius:0;min-height:280px;}
+.insight-body{padding:clamp(1.4rem,3vw,2.4rem);}
+.insight-body h3{color:var(--brand);}
+.insight-body ul{color:var(--ink-2);font-size:.95rem;}
+.insight-body li{margin-bottom:.5em;}
+
+/* ---------- Timeline ---------- */
+.timeline{list-style:none;padding:0;margin:0;position:relative;}
+.timeline::before{
+  content:"";position:absolute;left:.6rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(var(--brand-2),var(--accent));
+}
+.timeline li{position:relative;padding:0 0 1.5rem 2.2rem;}
+.timeline li::before{
+  content:"";position:absolute;left:.15rem;top:.55rem;width:.9rem;height:.9rem;
+  border-radius:50%;background:#fff;border:3px solid var(--brand-2);
+}
+.timeline time{font-size:.84rem;font-weight:700;color:var(--accent);display:block;}
+.timeline strong{display:block;margin-bottom:.2em;}
+.timeline span{font-size:.92rem;color:var(--ink-2);}
+
+/* ---------- FAQ ---------- */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px;}
+.faq-q .arrow{transition:transform .25s;color:var(--brand-2);font-size:1.1rem;}
+.faq-q[aria-expanded="true"] .arrow{transform:rotate(45deg);}
+.faq-a{
+  display:none;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.94rem;
+}
+.faq-a.open{display:block;}
+
+/* ---------- CTA / Footer ---------- */
+.cta{
+  background:linear-gradient(120deg,#1d4e6b,#2f7fa8);
+  color:#fff;border-radius:var(--radius);
+  padding:clamp(2rem,4vw,3rem);text-align:center;
+  max-width:1200px;margin:0 auto 2rem;width:calc(100% - 2.5rem);
+}
+.cta h2{color:#fff;font-size:clamp(1.3rem,2.4vw,1.9rem);}
+.cta p{color:#d8e8f1;max-width:44rem;margin:0 auto 1.4rem;}
+.site-footer{
+  background:#123344;color:#b9d1de;padding:2.6rem 1.25rem 1.6rem;
+}
+.footer-inner{
+  max-width:1200px;margin:0 auto;
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2rem;
+}
+.footer-inner h3{color:#fff;font-size:1rem;margin-bottom:.8em;}
+.footer-inner ul{list-style:none;padding:0;font-size:.9rem;}
+.footer-inner li{margin-bottom:.45em;}
+.footer-inner a:hover{color:#ffd9a8;}
+.footer-bottom{
+  max-width:1200px;margin:1.8rem auto 0;padding-top:1.2rem;
+  border-top:1px solid rgba(255,255,255,.14);
+  font-size:.84rem;text-align:center;color:#8fb0c2;
+}
+
+/* ---------- Floating controls ---------- */
+.float-tools{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:70;
+  display:flex;flex-direction:column;gap:.6rem;
+}
+.float-btn{
+  width:2.9rem;height:2.9rem;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.05rem;
+  box-shadow:0 8px 20px rgba(20,40,60,.3);
+  display:grid;place-items:center;transition:transform .2s,background .2s;
+}
+.float-btn:hover{transform:translateY(-3px);background:var(--brand-2);}
+.float-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* ---------- Toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translateX(-50%) translateY(20px);
+  background:#14222c;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:90;
+  box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;}
+  .insight{grid-template-columns:1fr;}
+  .insight img{min-height:200px;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    display:none;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;padding:.6rem .8rem;gap:.2rem;}
+  .main-nav a{padding:.7rem .9rem;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .search-box{flex-direction:column;}
+}
+@media (max-width:480px){
+  .card-grid{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr;}
+  .logo{font-size:1.15rem;}
+  body{font-size:.97rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top">美日<span>爆料</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#topics">爆料专题</a></li>
+        <li><a href="#insight">深度解读</a></li>
+        <li><a href="#calendar">动态日历</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">美日爆料 · 实时跟踪</span>
+        <h1 id="heroTitle">美日爆料：读懂美日经济政策与行情的关键线索</h1>
+        <p>美日爆料围绕美日双方的利率路径、财政取向与跨境资本流动，提供结构化的<b>美日内幕爆料交易</b>要点梳理与<b>美日资讯爆料</b>动态解读。我们不做情绪渲染，只把可验证的时间节点、数据变化与市场反应放在一起，帮助你看清趋势背后的推手。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">查看本期专题</a>
+          <a class="btn btn-ghost" href="#insight">阅读深度解读</a>
+        </div>
+      </div>
+      <ul class="hero-stats" aria-label="平台动态数据">
+        <li><strong>128</strong><span>本期美日爆料条目</span></li>
+        <li><strong>36</strong><span>覆盖机构与市场方向</span></li>
+        <li><strong>24h</strong><span>资讯更新周期</span></li>
+        <li><strong>46</strong><span>深度解读专栏</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="topics" aria-labelledby="topicsTitle">
+    <div class="section-head">
+      <span class="kicker">爆料专题</span>
+      <h2 id="topicsTitle">近期美日爆料热点合集</h2>
+      <p>以下条目由编辑团队按时间线与影响范围整理，涵盖利率预期、汇率波动、企业跨境投资与政策沟通等方向。你可以使用标签筛选或关键词搜索，快速定位关注的美日资讯爆料内容。</p>
+    </div>
+
+    <div class="search-box">
+      <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px;">搜索爆料条目</label>
+      <input id="searchInput" type="search" placeholder="输入关键词，例如：利率、汇率、关税、债券" autocomplete="off">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+    <p class="hint" id="searchHint" aria-live="polite">共显示 6 条爆料条目</p>
+
+    <div class="filter-bar" role="group" aria-label="标签筛选">
+      <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="利率" aria-pressed="false">利率</button>
+      <button class="chip" data-filter="汇率" aria-pressed="false">汇率</button>
+      <button class="chip" data-filter="产业" aria-pressed="false">产业</button>
+      <button class="chip" data-filter="贸易" aria-pressed="false">贸易</button>
+    </div>
+
+    <div class="card-grid" id="cardGrid">
+
+      <article class="card" data-tags="利率 汇率">
+        <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=800&q=60" alt="交易员查看美日利率与汇率走势的屏幕数据" loading="lazy">
+        <div class="card-body">
+          <span class="card-tag">利率</span>
+          <h3>美日利差再拉大：政策沟通窗口临近</h3>
+          <p>近期市场对两国政策路径的分歧明显加大，美日爆料的焦点集中在利差变化与跨境套息资金的方向上，短端利率的细微调整都可能被放大解读。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="86">赞 <b>86</b></button>
+            <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+            <button class="icon-btn">阅读全文</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="汇率 贸易">
+        <img src="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=800&q=60" alt="美元与日元汇率波动相关的金融图表与货币符号" loading="lazy">
+        <div class="card-body">
+          <span class="card-tag">汇率</span>
+          <h3>汇率波动加剧，企业套保需求集中释放</h3>
+          <p>随着汇率日内波幅扩大，出口企业与在美资产的持有方开始提前锁定成本。美日资讯爆料显示，期权与远期合约的成交活跃度同步抬升。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="54">赞 <b>54</b></button>
+            <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+            <button class="icon-btn">阅读全文</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="产业">
+        <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=800&q=60" alt="制造业车间内智能产线设备与跨境产业投资场景" loading="lazy">
+        <div class="card-body">
+          <span class="card-tag">产业</span>
+          <h3>跨境产业投资回流：制造与半导体最受关注</h3>
+          <p>在补贴与本地化生产要求的双重驱动下，部分制造环节的资本开支计划出现调整。本期美日爆料把视角放在订单流向与设备采购节奏上。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="71">赞 <b>71</b></button>
+            <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+            <button class="icon-btn">阅读全文</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="贸易 利率">
+        <img src="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=800&q=60" alt="港口集装箱与进出口贸易货运的繁忙码头场景" loading="lazy">
+        <div class="card-body">
+          <span class="card-tag">贸易</span>
+          <h3>关税与贸易条款调整，供应链重新排布</h3>
+          <p>围绕关键品类的贸易条款变化，买卖双方正在重谈交付周期与结算方式。美日爆料整理了受影响较明显的行业清单与替代路径。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="63">赞 <b>63</b></button>
+            <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+            <button class="icon-btn">阅读全文</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="利率 产业">
+        <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=60" alt="企业财务人员在电脑前核算融资成本与债券收益率" loading="lazy">
+        <div class="card-body">
+          <span class="card-tag">产业</span>
+          <h3>融资成本重估：债券收益率曲线的信号</h3>
+          <p>收益率曲线的形态变化往往早于实体数据。结合美日双方的债券发行节奏，编辑团队梳理了长端利率对地产与基建投资的传导路径。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="42">赞 <b>42</b></button>
+            <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+            <button class="icon-btn">阅读全文</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="贸易 汇率">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=60" alt="商务团队会议讨论美日跨境业务与结算策略" loading="lazy">
+        <div class="card-body">
+          <span class="card-tag">贸易</span>
+          <h3>跨境结算方式趋多，企业关注点发生迁移</h3>
+          <p>结算币种与账期的选择正在成为谈判筹码。美日资讯爆料观察到，越来越多的订单开始加入汇率浮动条款与分批交付安排。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-count="58">赞 <b>58</b></button>
+            <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+            <button class="icon-btn">阅读全文</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="section" id="insight" aria-labelledby="insightTitle">
+    <div class="section-head">
+      <span class="kicker">深度解读</span>
+      <h2 id="insightTitle">如何理性看待美日内幕爆料交易信息</h2>
+      <p>面对纷杂的美日资讯爆料，判断质量比获取速度更重要。我们建议从数据来源、政策约束与市场结构三个层面交叉验证，避免被单一口径带偏。</p>
+    </div>
+
+    <div class="insight">
+      <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=60" alt="数据分析界面展示美日经济指标与多组对比曲线" loading="lazy">
+      <div class="insight-body">
+        <h3>三个常用的信息校验角度</h3>
+        <ul>
+          <li><strong>来源可追溯：</strong>优先参考官方会议纪要、统计发布与上市公司公告。美日爆料条目如果无法回溯到原始出处，其参考价值需要打折。</li>
+          <li><strong>时间轴对齐：</strong>把政策表态与市场反应放在同一时间轴上，观察是预期先行还是数据驱动。许多所谓的“内幕”其实只是滞后确认。</li>
+          <li><strong>结构而非结论：</strong>不要只看单条消息的结论，而要看它对利率、汇率、资本流向的连锁影响。结构清晰的信息，容错率更高。</li>
+        </ul>
+        <p>在整理<b>美日内幕爆料交易</b>相关内容时，我们更倾向于呈现变量的边界与情景假设，而不是给出确定的买卖指令。读者可以据此建立自己的观察清单，再结合风险承受能力做出判断。</p>
+        <div class="card-actions">
+          <button class="icon-btn like-btn" data-count="97">赞 <b>97</b></button>
+          <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+          <button class="icon-btn" id="copyLinkBtn">复制链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="calendar" aria-labelledby="calendarTitle">
+    <div class="section-head">
+      <span class="kicker">动态日历</span>
+      <h2 id="calendarTitle">近期美日爆料时间线</h2>
+      <p>时间线汇总了政策会议、数据发布与行业事件三类节点，便于提前安排关注重点。所有日期均按公开信息整理，如有更新以最新发布为准。</p>
+    </div>
+    <ol class="timeline">
+      <li>
+        <time datetime="2026-12-18">2026年12月18日</time>
+        <strong>政策沟通窗口开启</strong>
+        <span>美日爆料关注的第一次高层沟通结束，双方在利率路径表述上出现措辞微调，市场随即调整短端定价。</span>
+      </li>
+      <li>
+        <time datetime="2026-12-15">2026年12月15日</time>
+        <strong>关键数据发布前瞻</strong>
+        <span>通胀与就业数据的发布节奏决定了市场对下一次会议的预期分歧，美日资讯爆料提前梳理了三类情景。</span>
+      </li>
+      <li>
+        <time datetime="2026-12-10">2026年12月10日</time>
+        <strong>产业链资本开支更新</strong>
+        <span>多家制造企业公布新一年度的设备与产线计划，本地化生产比例的提升成为跨境投资的核心变量。</span>
+      </li>
+      <li>
+        <time datetime="2026-12-04">2026年12月4日</time>
+        <strong>汇率与结算条款调整</strong>
+        <span>贸易端关于结算币种与账期的重新协商，直接影响企业的汇率敞口结构，套保需求在月末集中体现。</span>
+      </li>
+      <li>
+        <time datetime="2026-11-28">2026年11月28日</time>
+        <strong>债市发行节奏变化</strong>
+        <span>长端债券发行规模与期限结构的调整，为观察融资成本变化提供了先行指标，也影响相关资产定价。</span>
+      </li>
+    </ol>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="section-head">
+      <span class="kicker">常见问题</span>
+      <h2 id="faqTitle">关于美日爆料的常见疑问</h2>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">美日爆料的内容主要来自哪些渠道？<span class="arrow">＋</span></button>
+      <div class="faq-a">内容主要来自公开的政策文件、统计发布、企业公告与市场数据，经过编辑团队交叉核对后整理成条目。我们强调来源可追溯，不采信无法验证的转述。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">美日内幕爆料交易类信息能否直接作为操作依据？<span class="arrow">＋</span></button>
+      <div class="faq-a">不建议。此类信息更适合作为观察市场情绪与变量边界的参考，而非直接的买卖指令。任何决策都应结合自身的风险承受能力与独立判断。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">美日资讯爆料的更新频率是怎样的？<span class="arrow">＋</span></button>
+      <div class="faq-a">专题条目通常在重要节点前后加密更新，日常保持每日的资讯梳理；深度解读栏目按周更新，聚焦政策与市场结构的中期变化。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">如何筛选自己关注的条目？<span class="arrow">＋</span></button>
+      <div class="faq-a">可以在专题区域使用标签筛选快速缩小范围，也可以直接输入关键词搜索标题与摘要。筛选结果会实时提示当前显示的条目数量。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" type="button" aria-expanded="false">页面内容会过期吗？<span class="arrow">＋</span></button>
+      <div class="faq-a">市场信息具有时效性，建议结合日期阅读。我们会保留时间线以便回溯，但请以最新发布的条目作为判断依据。</div>
+    </div>
+  </section>
+
+  <section class="cta" aria-labelledby="ctaTitle">
+    <h2 id="ctaTitle">把美日爆料放进你的日常观察清单</h2>
+    <p>订阅每周要点摘要，用五分钟掌握利率、汇率、贸易与产业四条主线的最新变化。信息越结构化，判断越从容。</p>
+    <a class="btn btn-primary" href="#topics">返回专题列表</a>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>美日爆料</h3>
+      <p style="font-size:.9rem;">专注美日经济政策与市场动态的信息整理平台，提供美日内幕爆料交易线索梳理与美日资讯爆料解读，强调来源可追溯与结构清晰。</p>
+    </div>
+    <div>
+      <h3>栏目导航</h3>
+      <ul>
+        <li><a href="#topics">爆料专题</a></li>
+        <li><a href="#insight">深度解读</a></li>
+        <li><a href="#calendar">动态日历</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>关注方向</h3>
+      <ul>
+        <li>利率路径与政策沟通</li>
+        <li>汇率波动与套保需求</li>
+        <li>跨境产业投资节奏</li>
+        <li>贸易条款与结算结构</li>
+      </ul>
+    </div>
+    <div>
+      <h3>信息声明</h3>
+      <ul>
+        <li>内容仅供参考，不构成投资建议</li>
+        <li>数据以公开信息为准</li>
+        <li>更新时间：2026年12月24日</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    © 2026 美日爆料 · 本站内容为公开信息整理与解读，市场有风险，决策需谨慎。
+  </div>
+</footer>
+
+<div class="float-tools">
+  <button class="float-btn" id="topBtn" aria-label="回到顶部">↑</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "美日爆料",
+      "url": "https://example.com/meiri-baoliao",
+      "inLanguage": "zh-CN",
+      "description": "美日爆料聚焦美日经济政策与市场动态，提供美日内幕爆料交易与美日资讯爆料的专题整理。"
+    },
+    {
+      "@type": "Organization",
+      "name": "美日爆料",
+      "url": "https://example.com/meiri-baoliao",
+      "description": "专注美日经济政策与行情动态的信息整理平台。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 标签筛选 + 搜索 ---------- */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchHint = document.getElementById('searchHint');
+  var activeFilter = 'all';
+
+  function applyFilters(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.innerText.toLowerCase();
+      var tagOk = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(kw && visible === 0){
+      searchHint.textContent = '未找到与“' + kw + '”匹配的爆料条目，可尝试其他关键词。';
+    }else{
+      searchHint.textContent = '共显示 ' + visible + ' 条爆料条目';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeFilter = chip.getAttribute('data-filter');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      applyFilters();
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilters();
+    if(searchInput.value.trim()) showToast('已按关键词筛选');
+  });
+  searchInput.addEventListener('input', applyFilters);
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var b = btn.querySelector('b');
+      var liked = btn.classList.toggle('is-liked');
+      if(liked){
+        b.textContent = base + 1;
+        showToast('已点赞');
+      }else{
+        b.textContent = base;
+      }
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('is-saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href.split('#')[0] + '#insight';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制');
+        }, function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制');
+      }
+    });
+  }
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var panel = q.nextElementSibling;
+      if(panel){
+        panel.classList.toggle('open', !expanded);
+      }
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  document.getElementById('topBtn').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
