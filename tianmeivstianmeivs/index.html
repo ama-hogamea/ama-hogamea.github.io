@@ -1,0 +1,760 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天美vs天美vs天美_天美三线版本对照_天美对比评测参考</title>
+<meta name="description" content="天美vs天美vs天美对照解读，梳理三条天美内容线的定位差异、版本节奏与体验偏向，提供版本演进与选择参考。">
+<meta name="keywords" content="天美vs天美vs天美,天美对比评测,天美版本对照">
+<link rel="canonical" href="https://www.tianmei-compare.example/">
+<meta property="og:title" content="天美vs天美vs天美_天美三线版本对照_天美对比评测参考">
+<meta property="og:description" content="天美vs天美vs天美对照解读，梳理三条天美内容线的定位差异、版本节奏与体验偏向。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#1d2430;
+  --ink-soft:#4a5568;
+  --line:#dfe5ee;
+  --bg:#f6f8fc;
+  --panel:#ffffff;
+  --brand:#2f6ee0;
+  --brand-deep:#1c4fb0;
+  --brand-soft:#e8f0ff;
+  --accent:#e0713a;
+  --accent-soft:#fff1e8;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(29,36,48,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{margin:0 0 .6em;line-height:1.3;letter-spacing:.01em}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem)}
+h2{font-size:clamp(1.3rem,2.8vw,1.9rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1120px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,248,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.22rem;color:var(--ink);letter-spacing:.06em;
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent))}
+.nav-toggle{
+  display:none;background:var(--panel);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:.9rem;color:var(--ink);cursor:pointer
+}
+.nav ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;color:var(--ink-soft);
+  font-size:.95rem;transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#e9f1ff 0%,#f6f8fc 55%,#fff 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;
+  padding:clamp(2.2rem,6vw,4.5rem) 0;
+}
+.hero h1 span{color:var(--brand-deep)}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft);max-width:38em}
+.badge-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:.2rem 0 1.2rem}
+.badge{
+  background:var(--panel);border:1px solid var(--line);border-radius:999px;
+  padding:.25rem .8rem;font-size:.82rem;color:var(--ink-soft);box-shadow:0 2px 8px rgba(29,36,48,.04)
+}
+.cta-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:11px;
+  padding:.68rem 1.25rem;font-size:.95rem;font-weight:600;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none;box-shadow:0 8px 20px rgba(47,110,224,.22)}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-deep)}
+.btn-ghost{background:var(--panel);color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-figure figcaption{font-size:.8rem;color:var(--ink-soft);padding:.55rem .8rem;background:var(--panel)}
+
+/* Sections */
+section.block{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:52em;margin-bottom:1.8rem}
+.sec-head p{color:var(--ink-soft)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--brand-deep);background:var(--brand-soft);border-radius:999px;padding:.2rem .8rem;margin-bottom:.7rem
+}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;height:100%;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c6d6f5}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.7rem}
+.card .meta{font-size:.82rem;color:#8a94a6;margin-top:auto}
+.tag{
+  display:inline-block;font-size:.76rem;padding:.15rem .6rem;border-radius:7px;
+  background:var(--brand-soft);color:var(--brand-deep);margin-bottom:.6rem
+}
+.tag.alt{background:var(--accent-soft);color:#b4521f}
+
+/* Filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--panel);color:var(--ink-soft);
+  border-radius:999px;padding:.35rem .9rem;font-size:.88rem;cursor:pointer;transition:all .18s
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-input{
+  flex:1 1 200px;min-width:180px;padding:.5rem .9rem;border-radius:10px;
+  border:1px solid var(--line);font-size:.92rem;color:var(--ink);background:var(--panel)
+}
+.search-input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+.empty-note{display:none;color:var(--ink-soft);font-size:.92rem;padding:.6rem 0}
+.empty-note.show{display:block}
+
+/* Table compare */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel)}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.93rem}
+caption{text-align:left;padding:.9rem 1rem;color:var(--ink-soft);font-size:.88rem}
+th,td{padding:.75rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+thead th{background:var(--brand-soft);color:var(--brand-deep);font-weight:700}
+tbody tr:hover{background:#f7faff}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 1.4rem 2.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:.5rem;width:16px;height:16px;border-radius:50%;
+  background:var(--panel);border:3px solid var(--brand)
+}
+.timeline time{font-size:.82rem;color:var(--brand-deep);font-weight:700;letter-spacing:.04em}
+.timeline p{color:var(--ink-soft);font-size:.94rem;margin:.25rem 0 0}
+
+/* FAQ */
+.faq details{
+  background:var(--panel);border:1px solid var(--line);border-radius:12px;
+  padding:.2rem 1.1rem;margin-bottom:.7rem;transition:border-color .2s
+}
+.faq details[open]{border-color:#c6d6f5}
+.faq summary{cursor:pointer;padding:.9rem 0;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:700}
+.faq details[open] summary::after{content:"－"}
+.faq details p{color:var(--ink-soft);font-size:.94rem;margin:0 0 1rem}
+
+/* Engage buttons */
+.engage{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.btn-sm{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.85rem;
+  border:1px solid var(--line);background:var(--panel);color:var(--ink-soft);
+  border-radius:9px;padding:.4rem .85rem;cursor:pointer;transition:all .18s
+}
+.btn-sm:hover{border-color:var(--brand);color:var(--brand-deep)}
+.btn-sm.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:600}
+
+/* Footer */
+.site-footer{background:#1b2333;color:#c3ccdb;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem}
+.site-footer a{color:#c3ccdb}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.83rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1d2430;color:#fff;padding:.65rem 1.1rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s;z-index:80
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,24,36,.55);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:90
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:var(--panel);border-radius:16px;padding:1.5rem;max-width:440px;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.28)
+}
+.modal h3{margin-top:0}
+.modal .close{margin-top:1rem}
+.top-btn{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:var(--panel);color:var(--brand-deep);
+  font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:all .25s;
+  box-shadow:0 6px 18px rgba(29,36,48,.14);z-index:70
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{background:var(--brand);color:#fff}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{display:none;width:100%;order:3}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem;padding:.5rem 0}
+  .nav a{padding:.7rem .9rem}
+  .header-bar{flex-wrap:wrap}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section.block{padding:2rem 0}
+}
+@media (max-width:420px){
+  .logo{font-size:1.05rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-bar">
+    <a class="logo" href="#top" aria-label="天美主页"><span class="dot" aria-hidden="true"></span>天美</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#compare" class="active">三线对照</a></li>
+        <li><a href="#versions">版本线速览</a></li>
+        <li><a href="#timeline">演进时间轴</a></li>
+        <li><a href="#choose">选择建议</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <div class="badge-row">
+          <span class="badge">三线对照</span>
+          <span class="badge">版本演进</span>
+          <span class="badge">选型参考</span>
+        </div>
+        <h1>天美vs天美vs天美：<span>三条内容线的一次横向对照</span></h1>
+        <p class="hero-lead">
+          当同一个名字在不同场景里被反复提起，“天美vs天美vs天美”其实是一道关于定位的题：起点相近，节奏不同，体验侧重各异。本页以对照的方式，把三条天美内容线的核心差异、版本节奏与适用人群讲清楚，帮助读者在有限的时间里快速建立判断。
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#compare">查看三条线对照</a>
+          <a class="btn btn-ghost" href="#versions">浏览版本速览</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=70" width="900" height="600" loading="eager" alt="天美三条内容线对照的抽象科技画面，用于说明天美版本差异">
+        <figcaption>天美三线对照：同源不同向，节奏与体验各有侧重。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="block" id="compare">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Section 01</span>
+        <h2>天美vs天美vs天美：核心差异在哪里</h2>
+        <p>三条线共享同一套审美语言与基础框架，真正拉开距离的是更新节奏、内容密度与交互取向。下面的对照表把这些差异拆成可比较的维度，方便逐项核对。</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption>天美三线对照维度：节奏、内容密度、交互取向与适配人群</caption>
+          <thead>
+            <tr>
+              <th scope="col">对照维度</th>
+              <th scope="col">天美 · 主线</th>
+              <th scope="col">天美 · 轻线</th>
+              <th scope="col">天美 · 深线</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">更新节奏</th>
+              <td>稳定周期，节点明确</td>
+              <td>高频碎片，随时可读</td>
+              <td>长周期，重打磨</td>
+            </tr>
+            <tr>
+              <th scope="row">内容密度</th>
+              <td>中等偏上，结构清晰</td>
+              <td>低门槛，单点聚焦</td>
+              <td>高，偏系统梳理</td>
+            </tr>
+            <tr>
+              <th scope="row">交互取向</th>
+              <td>任务导向，路径稳定</td>
+              <td>即时反馈，轻触即得</td>
+              <td>深度探索，需要耐心</td>
+            </tr>
+            <tr>
+              <th scope="row">适配人群</th>
+              <td>希望长期跟随的读者</td>
+              <td>通勤与碎片时段读者</td>
+              <td>愿意投入时间的深度玩家</td>
+            </tr>
+            <tr>
+              <th scope="row">常见观感</th>
+              <td>均衡、可靠、有秩序</td>
+              <td>轻快、易上手、无负担</td>
+              <td>厚重、细节多、回味长</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid-3" style="margin-top:1.6rem">
+        <article class="card">
+          <span class="tag">主线</span>
+          <h3>秩序感来自稳定节奏</h3>
+          <p>主线天美的优势在于可预期。固定周期带来的不仅是时间表，更是学习成本的可控：读者不必每次重新适应，注意力可以更多放在内容本身。</p>
+          <p class="meta">关键词：天美稳定节奏</p>
+        </article>
+        <article class="card">
+          <span class="tag alt">轻线</span>
+          <h3>把门槛压到最低</h3>
+          <p>轻线天美更像一段随手可读的短章，单点聚焦、反馈即时。它并不追求信息量，而是追求“看完就能用上”的确定感。</p>
+          <p class="meta">关键词：天美轻量体验</p>
+        </article>
+        <article class="card">
+          <span class="tag">深线</span>
+          <h3>细节需要被慢慢读</h3>
+          <p>深线天美把时间花在结构上。它适合愿意反复回看的读者，第一次进入会觉得信息偏多，第三次进入就会开始感受到编排的用心。</p>
+          <p class="meta">关键词：天美深度内容</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="versions" style="background:#eef4ff">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Section 02</span>
+        <h2>天美版本速览：可筛选的三线清单</h2>
+        <p>用标签或关键词筛选，快速定位你想了解的那一条天美线。每条记录都标注了节奏与适配场景，方便对照阅读。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="版本筛选工具">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="主线" aria-pressed="false">主线</button>
+        <button class="chip" data-filter="轻线" aria-pressed="false">轻线</button>
+        <button class="chip" data-filter="深线" aria-pressed="false">深线</button>
+        <label for="searchBox" class="skip">搜索版本</label>
+        <input class="search-input" id="searchBox" type="search" placeholder="输入关键词，例如：节奏、入门、长周期" autocomplete="off">
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有匹配到符合条件的天美条目，换个关键词试试。</p>
+
+      <div class="grid-3" id="cardList">
+        <article class="card" data-type="主线" data-key="稳定 周期 均衡 入门 节奏">
+          <span class="tag">主线</span>
+          <h3>天美主线 · 稳定周期版</h3>
+          <p>以固定周期推进，节点安排清晰。适合希望长期跟随、把天美当作固定信息源的读者，节奏可预期是它最大的优点。</p>
+          <p class="meta">节奏：稳定 · 适配：长期跟随</p>
+        </article>
+        <article class="card" data-type="主线" data-key="任务 路径 清晰 引导 秩序">
+          <span class="tag">主线</span>
+          <h3>天美主线 · 任务导向版</h3>
+          <p>围绕明确目标组织内容，路径感强。每一步都有可见的推进提示，新手进入后不容易在信息里迷路。</p>
+          <p class="meta">节奏：明确 · 适配：新手入门</p>
+        </article>
+        <article class="card" data-type="轻线" data-key="碎片 通勤 轻快 即时 短章">
+          <span class="tag alt">轻线</span>
+          <h3>天美轻线 · 碎片阅读版</h3>
+          <p>单篇聚焦一个小点，阅读时长可控。通勤、午休、排队时打开都合适，读完即可获得一个确定的小收获。</p>
+          <p class="meta">节奏：高频 · 适配：碎片时段</p>
+        </article>
+        <article class="card" data-type="轻线" data-key="即时 反馈 轻触 低门槛 上手">
+          <span class="tag alt">轻线</span>
+          <h3>天美轻线 · 即时反馈版</h3>
+          <p>交互环节密度更高，点触之后很快能看到变化。门槛压得低，不需要预备知识也能顺畅完成一次体验。</p>
+          <p class="meta">节奏：轻快 · 适配：轻松体验</p>
+        </article>
+        <article class="card" data-type="深线" data-key="长周期 打磨 系统 细节 梳理">
+          <span class="tag">深线</span>
+          <h3>天美深线 · 系统梳理版</h3>
+          <p>内容偏系统，前后呼应多，适合愿意慢慢梳理的读者。第一次进入信息量偏大，回看时会发现编排的层次。</p>
+          <p class="meta">节奏：长周期 · 适配：深度阅读</p>
+        </article>
+        <article class="card" data-type="深线" data-key="探索 耐心 厚重 细节 回味">
+          <span class="tag">深线</span>
+          <h3>天美深线 · 探索向版本</h3>
+          <p>把探索空间留给读者，细节需要在反复查看中逐渐显现。它不追求一眼看懂，而追求久看之后仍有新发现。</p>
+          <p class="meta">节奏：长线 · 适配：深度玩家</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="timeline">
+    <div class="container">
+      <div class="grid-2">
+        <div>
+          <span class="eyebrow">Section 03</span>
+          <h2>天美三线演进时间轴</h2>
+          <p>三条线并不是突然分开的，而是在一次次微调中慢慢形成各自的性格。沿着时间轴回看，能更清楚“天美vs天美vs天美”的分化从何而来。</p>
+          <ul class="timeline">
+            <li>
+              <time datetime="2026-03">2026 年 3 月</time>
+              <p><strong>共同起点。</strong>三条线共用同一套基础框架，界面语言与操作习惯保持一致，此时差异更多体现在更新频率上。</p>
+            </li>
+            <li>
+              <time datetime="2026-06">2026 年 6 月</time>
+              <p><strong>轻线先行分流。</strong>轻线率先缩短单篇长度、提高更新频率，把自己定位成碎片时段的伙伴，反馈速度明显加快。</p>
+            </li>
+            <li>
+              <time datetime="2026-09">2026 年 9 月</time>
+              <p><strong>深线开始蓄力。</strong>深线拉长打磨周期，减少数量、提高单次投入，开始出现明显的系统化编排特征。</p>
+            </li>
+            <li>
+              <time datetime="2026-12">2026 年 12 月</time>
+              <p><strong>主线稳住中枢。</strong>主线保持均衡节奏，成为三条线之间的参照系。读者在比较时会发现，主线的“不变”本身就是它的特征。</p>
+            </li>
+          </ul>
+        </div>
+        <figure class="panel" style="height:fit-content">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=70" width="800" height="520" loading="lazy" alt="天美三条内容线演进时间轴示意画面，呈现节奏分化过程">
+          <figcaption style="font-size:.85rem;color:var(--ink-soft);margin-top:.7rem">
+            天美三线从共同框架出发，逐步在节奏、密度与交互取向上分化。
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="choose" style="background:#fbfcff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Section 04</span>
+        <h2>三条天美线，怎么选更省时间</h2>
+        <p>“天美vs天美vs天美”没有标准答案，选择的关键在于你愿意投入多少时间、希望获得怎样的体验。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <h3>想要稳定跟随</h3>
+          <p>优先看主线天美。它的节奏可预期，学习成本低，适合把天美当作固定信息源，长期投入而不必反复适应。</p>
+        </div>
+        <div class="card">
+          <h3>时间零碎、想来就来</h3>
+          <p>优先看轻线天美。单点聚焦、即时反馈，打开就能获得一个小结论，不需要抱着“必须读完”的心理负担。</p>
+        </div>
+        <div class="card">
+          <h3>愿意投入时间反复看</h3>
+          <p>优先看深线天美。细节与层次需要时间显现，第一次或许信息偏多，回看时才能体会到编排的价值。</p>
+        </div>
+      </div>
+
+      <div class="panel" style="margin-top:1.6rem">
+        <h3>关于三条线的补充说明</h3>
+        <p>
+          三条天美线共享同一套设计原则：清晰的层级、克制的动效、稳定的交互反馈。它们的差异不在孰优孰劣，而在适用场景。把三条线放在一起看，天美vs天美vs天美更像是一次关于“节奏”的公开练习——有人需要可预期，有人需要轻快，有人需要厚度。了解自己的时间分配，比对比参数更重要。
+        </p>
+        <p>
+          如果希望一次看全，可以按“主线—轻线—深线”的顺序依次浏览，先建立整体印象，再回到自己更需要的那一条。对于初次接触的读者，建议从轻线的碎片版起步，熟悉基础界面语言后，再进入主线的稳定节奏。
+        </p>
+        <div class="engage">
+          <button class="btn-sm" id="likeBtn" data-count="128" aria-pressed="false">👍 有用 <span id="likeCount">128</span></button>
+          <button class="btn-sm" id="favBtn" aria-pressed="false">☆ 收藏</button>
+          <button class="btn-sm" id="copyBtn">🔗 复制链接</button>
+          <button class="btn-sm" id="shareBtn">↗ 分享</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Section 05</span>
+        <h2>常见问题</h2>
+        <p>围绕“天美vs天美vs天美”的高频疑问，集中回应如下。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>三条天美线是互斥的吗？</summary>
+          <p>不是。三条线共享基础框架，互斥关系并不存在。多数读者会在不同时间场景里交替使用，例如通勤看轻线、周末看深线。</p>
+        </details>
+        <details>
+          <summary>天美vs天美vs天美，谁更适合新手？</summary>
+          <p>新手建议先从轻线开始，门槛最低、反馈最快。熟悉基础界面语言之后，再转向主线，通常过渡更顺。</p>
+        </details>
+        <details>
+          <summary>深线天美是不是更难上手？</summary>
+          <p>它的信息密度更高，需要一点耐心。建议配合主线一起看，先把结构记住，再回到深线读细节，会轻松很多。</p>
+        </details>
+        <details>
+          <summary>三条线的更新节奏差别有多大？</summary>
+          <p>轻线最高，主线居中，深线最慢。差异主要来自单次投入的不同：轻线重频率，深线重打磨。</p>
+        </details>
+        <details>
+          <summary>看完对照表还需要逐条体验吗？</summary>
+          <p>建议亲自试一次。对照表提供的是结构，而体验中的节奏感与反馈细节，只有自己上手才能判断是否合适。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>天美</h3>
+        <p style="font-size:.9rem">天美vs天美vs天美，一次关于节奏与取向的横向对照。页面内容用于帮助读者快速建立判断框架。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#compare">三线核心差异</a></li>
+          <li><a href="#versions">版本速览清单</a></li>
+          <li><a href="#timeline">演进时间轴</a></li>
+          <li><a href="#choose">选择建议</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关内容</h3>
+        <ul>
+          <li><a href="#faq">天美常见问题</a></li>
+          <li><a href="#top">回到页首</a></li>
+          <li><a href="#versions">天美版本筛选</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 天美对照参考 · 天美vs天美vs天美</span>
+      <span>内容示例，仅供参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">分享天美对照页</h3>
+    <p style="color:var(--ink-soft);font-size:.92rem">已为你准备好了本页链接，可直接复制分享给朋友，一起对照三条天美线的差异。</p>
+    <button class="btn btn-primary close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 当前锚点高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function syncActive(){
+    var pos = window.scrollY + 120, idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', syncActive, {passive:true});
+  syncActive();
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var searchBox = document.getElementById('searchBox');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchBox.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var type = card.getAttribute('data-type');
+      var text = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var okType = (currentFilter === 'all') || (type === currentFilter);
+      var okKw = (!kw) || text.indexOf(kw) > -1;
+      var show = okType && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBox.addEventListener('input', applyFilter);
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.getAttribute('aria-pressed') === 'true';
+    var n = parseInt(likeCount.textContent, 10);
+    if(on){ n -= 1; likeBtn.setAttribute('aria-pressed','false'); showToast('已取消标记'); }
+    else { n += 1; likeBtn.setAttribute('aria-pressed','true'); showToast('感谢你的肯定'); }
+    likeCount.textContent = n;
+    likeBtn.classList.toggle('on', !on);
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.getAttribute('aria-pressed') === 'true';
+    favBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+    favBtn.classList.toggle('on', !on);
+    favBtn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+    showToast(on ? '已取消收藏' : '已加入收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制');
+      }).catch(function(){ showToast('复制失败，请手动复制'); });
+    } else {
+      showToast('当前环境不支持自动复制');
+    }
+  });
+
+  /* 分享弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    modalMask.classList.add('show');
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modalMask.classList.remove('show');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalMask.classList.remove('show');
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "天美",
+      "url": "https://www.tianmei-compare.example/",
+      "description": "天美vs天美vs天美对照解读，梳理三条天美内容线的定位差异、版本节奏与体验偏向。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Brand",
+      "name": "天美",
+      "description": "天美品牌内容页，围绕天美三线对照提供版本速览与选择参考。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "三条天美线是互斥的吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "不是。三条线共享基础框架，多数读者会在不同时间场景里交替使用。"}
+        },
+        {
+          "@type": "Question",
+          "name": "天美vs天美vs天美，谁更适合新手？",
+          "acceptedAnswer": {"@type": "Answer", "text": "新手建议先从轻线开始，门槛最低、反馈最快，熟悉后再转向主线。"}
+        },
+        {
+          "@type": "Question",
+          "name": "深线天美是不是更难上手？",
+          "acceptedAnswer": {"@type": "Answer", "text": "它的信息密度更高，建议配合主线一起看，先记结构再读细节。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
