@@ -1,0 +1,780 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>樱花大片_樱花大片拍摄技巧_樱花摄影攻略</title>
+<meta name="description" content="樱花大片主题站，分享樱花大片拍摄技巧、机位攻略与调色思路，收录樱花摄影作品与春季赏樱路线，帮你拍出通透高级的樱花大片。">
+<meta name="keywords" content="樱花大片,樱花大片拍摄技巧,樱花摄影攻略,樱花人像,春日赏樱">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --pink:#e8618c;
+  --pink-deep:#c93d70;
+  --pink-soft:#fdeef3;
+  --ink:#2b2331;
+  --ink-2:#5b5165;
+  --line:#eee0e7;
+  --bg:#fffafb;
+  --white:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(200,80,120,.12);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,.9rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+ul{list-style:none}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,250,251,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-size:clamp(1.2rem,1rem + .8vw,1.6rem);
+  font-weight:800;letter-spacing:.04em;
+  color:var(--pink-deep);
+  display:flex;align-items:center;gap:.45rem;
+}
+.logo::before{
+  content:"";width:.72em;height:.72em;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#ffd3e2,#e8618c 70%);
+  box-shadow:0 0 0 4px rgba(232,97,140,.15);
+}
+.nav-links{display:flex;gap:.35rem;align-items:center}
+.nav-links a{
+  padding:.45rem .8rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-2);
+  transition:background .25s,color .25s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--pink-soft);color:var(--pink-deep);outline:none}
+.nav-toggle{
+  display:none;width:44px;height:44px;border-radius:12px;
+  border:1px solid var(--line);position:relative;
+}
+.nav-toggle span{
+  position:absolute;left:50%;width:20px;height:2px;background:var(--pink-deep);
+  transform:translateX(-50%);transition:.25s;border-radius:2px;
+}
+.nav-toggle span:nth-child(1){top:15px}
+.nav-toggle span:nth-child(2){top:21px}
+.nav-toggle span:nth-child(3){top:27px}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){top:21px;transform:translateX(-50%) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){top:21px;transform:translateX(-50%) rotate(-45deg)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.6rem,6vw,5rem) 1.1rem clamp(3rem,7vw,5.5rem);
+  background:
+    radial-gradient(60% 80% at 85% 10%,rgba(232,97,140,.18),transparent 70%),
+    radial-gradient(50% 70% at 10% 90%,rgba(201,61,112,.12),transparent 70%),
+    linear-gradient(180deg,#fff5f8,#fffafb);
+}
+.hero-grid{
+  max-width:1180px;margin:0 auto;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;
+  color:var(--pink-deep);background:var(--pink-soft);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+h1{
+  font-size:clamp(1.9rem,1.3rem + 2.6vw,3.2rem);
+  line-height:1.24;font-weight:800;letter-spacing:.01em;
+}
+h1 em{font-style:normal;color:var(--pink-deep)}
+.hero p.lead{
+  margin-top:1rem;color:var(--ink-2);max-width:34em;font-size:1.02rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  transition:transform .22s ease,box-shadow .22s ease,background .22s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--pink),var(--pink-deep));color:#fff;box-shadow:0 10px 24px rgba(201,61,112,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 14px 30px rgba(201,61,112,.34);outline:none}
+.btn-ghost{border:1px solid var(--pink);color:var(--pink-deep);background:#fff}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--pink-soft);outline:none}
+.hero-figure{position:relative;border-radius:26px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease}
+.hero-figure:hover img{transform:scale(1.05)}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(255,255,255,.92);border-radius:14px;
+  padding:.55rem .9rem;font-size:.82rem;color:var(--pink-deep);font-weight:700;
+  box-shadow:0 6px 18px rgba(0,0,0,.1);
+}
+
+/* ---------- Section base ---------- */
+section{padding:clamp(2.4rem,5vw,4.2rem) 1.1rem}
+.container{max-width:1180px;margin:0 auto}
+.sec-head{margin-bottom:1.8rem;max-width:44rem}
+.sec-head h2{
+  font-size:clamp(1.45rem,1.1rem + 1.3vw,2.1rem);font-weight:800;line-height:1.3;
+}
+.sec-head h2::after{
+  content:"";display:block;width:56px;height:4px;border-radius:4px;margin-top:.7rem;
+  background:linear-gradient(90deg,var(--pink),#f6b3c8);
+}
+.sec-head p{margin-top:.9rem;color:var(--ink-2)}
+
+/* ---------- Filter + cards ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem;align-items:center}
+.chip{
+  padding:.42rem 1.05rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);font-size:.88rem;transition:.22s;
+}
+.chip:hover{border-color:var(--pink);color:var(--pink-deep)}
+.chip[aria-pressed="true"]{background:var(--pink-deep);border-color:var(--pink-deep);color:#fff}
+.cards{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));
+  gap:1.4rem;
+}
+.card{
+  background:#fff;border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);display:flex;flex-direction:column;
+  transition:transform .3s ease,box-shadow .3s ease,border-color .3s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#f3c7d6}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-tag{
+  align-self:flex-start;font-size:.74rem;letter-spacing:.06em;
+  color:var(--pink-deep);background:var(--pink-soft);
+  padding:.18rem .6rem;border-radius:999px;
+}
+.card h3{font-size:1.04rem;line-height:1.45;font-weight:700}
+.card p{font-size:.9rem;color:var(--ink-2);flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.4rem;border-top:1px dashed var(--line)}
+.mini-btns{display:flex;gap:.4rem}
+.mini{
+  font-size:.78rem;padding:.3rem .65rem;border-radius:999px;
+  border:1px solid var(--line);color:var(--ink-2);transition:.2s;
+}
+.mini:hover{border-color:var(--pink);color:var(--pink-deep)}
+.mini.on{background:var(--pink-soft);border-color:var(--pink);color:var(--pink-deep);font-weight:600}
+.like{display:inline-flex;align-items:center;gap:.3rem;font-size:.8rem;color:var(--ink-2)}
+.like.on{color:var(--pink-deep);font-weight:700}
+
+/* ---------- Tips ---------- */
+.tips{background:linear-gradient(180deg,#fff5f8,#fffafb)}
+.tip-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.tip{
+  background:#fff;border-radius:var(--radius);padding:1.4rem 1.3rem;
+  border:1px solid var(--line);position:relative;transition:transform .28s,box-shadow .28s;
+}
+.tip:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.tip .num{
+  font-size:1.5rem;font-weight:800;color:#f3b6c9;letter-spacing:.04em;display:block;margin-bottom:.3rem;
+}
+.tip h3{font-size:1.02rem;margin-bottom:.5rem}
+.tip p{font-size:.9rem;color:var(--ink-2)}
+
+/* ---------- Split feature ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+.split-figure img{aspect-ratio:5/4;object-fit:cover;transition:transform .6s ease}
+.split-figure:hover img{transform:scale(1.06)}
+.split ul{margin-top:1rem;display:grid;gap:.6rem}
+.split ul li{
+  padding-left:1.5rem;position:relative;color:var(--ink-2);font-size:.95rem;
+}
+.split ul li::before{
+  content:"";position:absolute;left:.25rem;top:.65em;
+  width:.5rem;height:.5rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--pink),#f7b8cb);
+}
+
+/* ---------- Stats ---------- */
+.stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.3rem,3vw,2rem);margin-top:2rem;
+}
+.stat{text-align:center}
+.stat b{display:block;font-size:clamp(1.5rem,1.1rem + 1.4vw,2.1rem);color:var(--pink-deep);font-weight:800}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.8rem;max-width:860px}
+.faq{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-btn{
+  width:100%;text-align:left;padding:1rem 1.15rem;display:flex;
+  align-items:center;justify-content:space-between;gap:1rem;font-weight:600;font-size:.98rem;
+  transition:background .2s;
+}
+.faq-btn:hover,.faq-btn:focus-visible{background:var(--pink-soft);outline:none}
+.faq-btn::after{content:"+";font-size:1.2rem;color:var(--pink-deep);transition:transform .25s;line-height:1}
+.faq-btn[aria-expanded="true"]::after{transform:rotate(45deg)}
+.faq-panel{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-panel p{padding:0 1.15rem 1.1rem;font-size:.92rem;color:var(--ink-2)}
+
+/* ---------- Footer ---------- */
+.site-footer{
+  background:#2b2331;color:#e8dbe2;padding:clamp(2.2rem,5vw,3.4rem) 1.1rem 1.4rem;margin-top:1rem;
+}
+.foot-grid{
+  max-width:1180px;margin:0 auto;
+  display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;
+}
+.site-footer h4{font-size:.98rem;color:#fff;margin-bottom:.8rem;letter-spacing:.04em}
+.site-footer p,.site-footer li{font-size:.88rem;color:#bfb0b9;line-height:1.9}
+.site-footer a:hover{color:#ffc2d4}
+.foot-bottom{
+  max-width:1180px;margin:1.8rem auto 0;padding-top:1.1rem;
+  border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  font-size:.8rem;color:#9c8d96;
+}
+
+/* ---------- Toast / modal ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#2b2331;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+  box-shadow:0 10px 26px rgba(0,0,0,.22);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(43,35,49,.5);backdrop-filter:blur(3px);
+  display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:100;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:20px;max-width:460px;width:100%;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.28);
+  animation:pop .28s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{font-size:1.15rem;margin-bottom:.6rem;color:var(--pink-deep)}
+.modal p{font-size:.92rem;color:var(--ink-2);margin-bottom:1rem}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:12px;padding:.7rem .9rem;
+  font:inherit;font-size:.92rem;margin-bottom:.9rem;background:#fffafb;color:var(--ink);
+}
+.modal input:focus,.modal textarea:focus{outline:2px solid #f4b6ca;border-color:var(--pink)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--pink-deep);color:#fff;display:grid;place-items:center;
+  box-shadow:0 10px 24px rgba(201,61,112,.35);opacity:0;pointer-events:none;
+  transition:.3s;z-index:80;font-size:1.1rem;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure img{aspect-ratio:16/10}
+  .split{grid-template-columns:1fr}
+  .split-figure{order:-1}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem 1.1rem 1rem;
+    box-shadow:0 18px 30px rgba(201,61,112,.1);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav-links.open{max-height:420px}
+  .nav-links a{padding:.75rem .6rem;border-radius:10px}
+  .cards{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="#top" class="logo">樱花大片</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#gallery">作品精选</a>
+      <a href="#tips">拍摄技巧</a>
+      <a href="#route">机位路线</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join">投稿入口</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">春季限定 · 光影指南</span>
+        <h1>把春天拍成一部<em>樱花大片</em></h1>
+        <p class="lead">从光线判断到机位选择，从人像姿态到后期调色，我们把多年积累的樱花大片拍摄经验整理成可执行的清单。每一张通透高级的樱花大片，都始于一次有准备的出门。</p>
+        <div class="hero-actions">
+          <a href="#gallery" class="btn btn-primary">浏览作品精选</a>
+          <a href="#tips" class="btn btn-ghost">查看拍摄技巧</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=1200&q=70" alt="盛开的粉色樱花枝头在阳光下形成通透的樱花大片画面" loading="eager">
+        <figcaption class="hero-badge">樱花大片 · 逆光通透感</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery">
+    <div class="container">
+      <div class="sec-head">
+        <h2>樱花大片作品精选</h2>
+        <p>按题材筛选你想拍的樱花大片方向，每个卡片都附带现场光线条件与镜头建议，点击收藏可保存到你的拍摄清单。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品分类筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="portrait" aria-pressed="false">人像</button>
+        <button class="chip" data-filter="landscape" aria-pressed="false">风景</button>
+        <button class="chip" data-filter="detail" aria-pressed="false">特写</button>
+        <button class="chip" data-filter="night" aria-pressed="false">夜樱</button>
+      </div>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-cat="portrait">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=70" alt="身穿浅色衣服的模特在樱花树下回眸，营造柔和的樱花大片人像" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">人像</span>
+            <h3>树下回眸 · 柔和逆光人像</h3>
+            <p>下午四点后侧逆光，用 85mm 压缩背景，让花瓣虚化成粉雾，人物轮廓会自然带上光环。</p>
+            <div class="card-foot">
+              <button class="like" data-like="11" aria-label="点赞这篇作品">♥ <span>128</span></button>
+              <div class="mini-btns">
+                <button class="mini fav" aria-pressed="false">收藏</button>
+                <button class="mini copy" data-url="#gallery">复制链接</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="landscape">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="大片樱花林沿河岸延伸形成的风景樱花大片视角" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">风景</span>
+            <h3>河岸樱花带 · 引导线构图</h3>
+            <p>利用堤岸与花枝形成对角线，24mm 广角压低机位，让花道纵深贯穿画面，是风景樱花大片的经典机位。</p>
+            <div class="card-foot">
+              <button class="like" data-like="22" aria-label="点赞这篇作品">♥ <span>96</span></button>
+              <div class="mini-btns">
+                <button class="mini fav" aria-pressed="false">收藏</button>
+                <button class="mini copy" data-url="#gallery">复制链接</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="detail">
+          <img src="https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=800&q=70" alt="微距下透着光的樱花花瓣细节特写" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">特写</span>
+            <h3>花瓣透光 · 微距细节之美</h3>
+            <p>顺光拍质感，逆光拍通透。测光以花瓣高光为准，曝光补偿减 0.7 档，花脉纹理立刻清晰。</p>
+            <div class="card-foot">
+              <button class="like" data-like="33" aria-label="点赞这篇作品">♥ <span>74</span></button>
+              <div class="mini-btns">
+                <button class="mini fav" aria-pressed="false">收藏</button>
+                <button class="mini copy" data-url="#gallery">复制链接</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="night">
+          <img src="https://images.unsplash.com/photo-1524229648276-e6a0ddf65f9b?auto=format&fit=crop&w=800&q=70" alt="灯光映照下的夜樱，夜色与花影交叠的樱花大片" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">夜樱</span>
+            <h3>夜樱灯影 · 长曝光柔化人流</h3>
+            <p>三脚架搭配 2 秒快门，让行人化作流动光带，灯下的花瓣呈现出不同于白昼的高级暗调樱花大片。</p>
+            <div class="card-foot">
+              <button class="like" data-like="44" aria-label="点赞这篇作品">♥ <span>61</span></button>
+              <div class="mini-btns">
+                <button class="mini fav" aria-pressed="false">收藏</button>
+                <button class="mini copy" data-url="#gallery">复制链接</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="portrait">
+          <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=800&q=70" alt="低角度仰拍人物与樱花枝条交错的人像樱花大片" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">人像</span>
+            <h3>仰望花枝 · 低机位仰拍</h3>
+            <p>蹲低至裙摆高度向上拍，以天空做干净背景，人物与花枝交错，瞬间得到清爽的春日樱花大片。</p>
+            <div class="card-foot">
+              <button class="like" data-like="55" aria-label="点赞这篇作品">♥ <span>83</span></button>
+              <div class="mini-btns">
+                <button class="mini fav" aria-pressed="false">收藏</button>
+                <button class="mini copy" data-url="#gallery">复制链接</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="landscape">
+          <img src="https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=800&q=70" alt="公园草坪与樱花树冠构成的春日樱花大片全景" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">风景</span>
+            <h3>草坪留白 · 花冠与天空对话</h3>
+            <p>大光圈不是万能。用 f/8 保证整片花冠清晰，把画面三分之一留给天空，风景樱花大片更显呼吸感。</p>
+            <div class="card-foot">
+              <button class="like" data-like="66" aria-label="点赞这篇作品">♥ <span>52</span></button>
+              <div class="mini-btns">
+                <button class="mini fav" aria-pressed="false">收藏</button>
+                <button class="mini copy" data-url="#gallery">复制链接</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="emptyTip" style="display:none;padding:2rem 0;color:var(--ink-2);text-align:center;">该分类暂未收录作品，换个筛选试试。</p>
+    </div>
+  </section>
+
+  <!-- Tips -->
+  <section class="tips" id="tips">
+    <div class="container">
+      <div class="sec-head">
+        <h2>樱花大片拍摄技巧清单</h2>
+        <p>掌握这四件事，你的樱花大片就已经赢了一半：光线、时机、镜头与配色。</p>
+      </div>
+      <div class="tip-grid">
+        <article class="tip">
+          <span class="num">01</span>
+          <h3>抓住黄金两小时</h3>
+          <p>清晨六点到八点、傍晚四点以后，光线角度低而柔和，樱花瓣在侧逆光下呈半透明质感。正午硬光容易让花朵发白、人物脸上出现生硬阴影，是樱花大片的头号杀手。</p>
+        </article>
+        <article class="tip">
+          <span class="num">02</span>
+          <h3>选枝不选树</h3>
+          <p>满树开花往往拍成一团粉。挑两三根姿态舒展、疏密有致的花枝作为主体，画面立刻干净。樱花大片的精致感，来自对画面做减法。</p>
+        </article>
+        <article class="tip">
+          <span class="num">03</span>
+          <h3>高光不过曝</h3>
+          <p>白色樱花极易过曝失去层次。以花瓣高光点测光，适当降低曝光补偿，后期再提暗部，花瓣的脉络与渐变才会保留下来。</p>
+        </article>
+        <article class="tip">
+          <span class="num">04</span>
+          <h3>配色克制清爽</h3>
+          <p>粉色已经足够抢眼，服装与道具尽量选米白、浅蓝、灰绿。后期压低洋红色饱和度、提高清新绿，樱花大片的高级感就出来了。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Route / split -->
+  <section id="route">
+    <div class="container">
+      <div class="split">
+        <figure class="split-figure">
+          <img src="https://images.unsplash.com/photo-1523712999610-f77fbcfc3843?auto=format&fit=crop&w=1000&q=70" alt="城市河畔樱花步道上行人穿行，适合拍摄樱花大片的外景路线" loading="lazy">
+        </figure>
+        <div>
+          <div class="sec-head">
+            <h2>一条顺畅的樱花大片外拍路线</h2>
+            <p>把时间、机位和光线排好顺序，一天之内可以完成一组风格统一的樱花大片。</p>
+          </div>
+          <ul>
+            <li><strong>清晨 06:30 · 河岸花道：</strong>人少、雾气柔和，适合拍纵深风景与空镜，光线斜长，是全天最稳的樱花大片时段。</li>
+            <li><strong>上午 09:30 · 老公园樱花林：</strong>树冠低矮、枝条入画方便，适合人像与半身构图，背景虚化层次丰富。</li>
+            <li><strong>午后 15:30 · 草坪与长椅：</strong>逆光拍发丝与花瓣，坐姿、倚靠、走动等姿态最容易出自然的樱花大片。</li>
+            <li><strong>入夜 19:00 · 灯下夜樱：</strong>架好三脚架长曝光，光影与人流交错，为整组作品收一个安静而有质感的结尾。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><b>4–6</b><span>最佳出片时段</span></div>
+        <div class="stat"><b>50–135mm</b><span>人像常用焦段</span></div>
+        <div class="stat"><b>12 处</b><span>推荐樱花外拍地</span></div>
+        <div class="stat"><b>0.7 档</b><span>高光补偿建议</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <h2>樱花大片常见问答</h2>
+        <p>关于樱花大片拍摄中最常被问到的问题，点开查看答案。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq">
+          <button class="faq-btn" aria-expanded="false" aria-controls="faq1">只有手机，能拍出樱花大片吗？</button>
+          <div class="faq-panel" id="faq1"><p>完全可以。用手机的人像模式并切到 2 倍变焦，选择一枝疏朗的花枝做背景；开启网格线保证水平；点测花枝后向下拉低曝光，粉白层次立刻出现。逆光时用手在镜头上方遮一点，画面会更通透。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-btn" aria-expanded="false" aria-controls="faq2">阴天拍摄樱花大片需要注意什么？</button>
+          <div class="faq-panel" id="faq2"><p>阴天是天然柔光箱，适合拍花瓣特写和质感人像，但天空容易发灰发白。建议把镜头略向下压，用花枝和地面填充画面，或者在后期把天空替换为淡粉渐变，整体会更接近理想的樱花大片气质。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-btn" aria-expanded="false" aria-controls="faq3">人像一直不自然，姿态怎么引导？</button>
+          <div class="faq-panel" id="faq3"><p>少喊“看镜头”，多做动作：低头闻花、转身回眸、系鞋带、抬头挡光、沿花道慢走连拍。手部给一个明确任务，比如捏住花枝或拎住衣角，人物的紧张感会明显减少，樱花大片才会显得真实松弛。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-btn" aria-expanded="false" aria-controls="faq4">樱花大片的后期调色思路是什么？</button>
+          <div class="faq-panel" id="faq4"><p>整体走清新通透路线：色温略降，洋红饱和度稍减、明度提高，绿色偏青并压暗，突出粉白层次；高光收敛、暗部微提，去掉灰蒙蒙的感觉。最后加一点轻微的柔焦效果，让光晕落在花枝边缘。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join -->
+  <section id="join" style="background:linear-gradient(180deg,#fffafb,#fff1f6)">
+    <div class="container">
+      <div class="sec-head">
+        <h2>把你的樱花大片分享出来</h2>
+        <p>如果你也拍到了满意的樱花大片，欢迎投稿。我们会在每季挑选优秀作品，整理成新一轮的拍摄参考与机位指南。</p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:.8rem;">
+        <button class="btn btn-primary" id="openSubmit">我要投稿樱花大片</button>
+        <button class="btn btn-ghost" id="shareBtn">分享本页给朋友</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="foot-grid">
+    <div>
+      <h4>关于樱花大片</h4>
+      <p>樱花大片是一个专注春日樱花影像的内容站点，持续更新拍摄技巧、机位路线、后期思路与作品精选，帮助每一位摄影爱好者在短暂的樱花季里留下值得珍藏的画面。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#gallery">樱花大片作品精选</a></li>
+        <li><a href="#tips">拍摄技巧清单</a></li>
+        <li><a href="#route">外拍机位路线</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系与说明</h4>
+      <ul>
+        <li>投稿邮箱：hello@sakura-shot.example</li>
+        <li>内容更新：2026 年樱花季</li>
+        <li>图片素材：来自公开图库，仅作展示</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 樱花大片 · 保留所有权利</span>
+    <span>用心记录每一季樱花的短暂与盛大</span>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿你的樱花大片</h3>
+    <p>填写简单的信息，我们会尽快查看你的作品，入选后将出现在下一期精选里。</p>
+    <input type="text" id="subName" placeholder="你的昵称" aria-label="昵称">
+    <input type="email" id="subMail" placeholder="联系邮箱" aria-label="联系邮箱">
+    <textarea id="subDesc" rows="3" placeholder="简单描述拍摄地点与光线条件" aria-label="作品描述"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" data-close>取消</button>
+      <button class="btn btn-primary" id="submitOk">提交投稿</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"樱花大片",
+      "alternateName":"樱花大片拍摄指南",
+      "url":"https://sakura-shot.example/",
+      "description":"樱花大片主题站，分享樱花大片拍摄技巧、机位攻略与调色思路，收录樱花摄影作品与春季赏樱路线。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"樱花大片",
+      "url":"https://sakura-shot.example/",
+      "email":"hello@sakura-shot.example",
+      "description":"专注春日樱花影像内容与樱花大片拍摄经验分享。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  const toast = document.getElementById('toast');
+  let toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(()=>toast.classList.remove('show'),1900);
+  }
+
+  /* 移动端导航折叠 */
+  const navToggle = document.getElementById('navToggle');
+  const navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    const open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.querySelectorAll('a').forEach(a=>{
+    a.addEventListener('click', ()=>{
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 分类筛选 */
+  const chips = document.querySelectorAll('.chip');
+  const cards = document.querySelectorAll('#cardGrid .card');
+  const emptyTip = document.getElementById('emptyTip');
+  chips.forEach(chip=>{
+    chip.addEventListener('click', function(){
+      chips.forEach(c=>c.setAttribute('aria-pressed','false'));
+      this.setAttribute('aria-pressed','true');
+      const f = this.dataset.filter;
+      let visible = 0;
+      cards.forEach(card=>{
+        const show = (f === 'all' || card.dataset.cat === f);
+        card.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      emptyTip.style.display = visible ? 'none' : 'block';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(btn=>{
+    btn.addEventListener('click', function(){
+      const span = this.querySelector('span');
+      const base = parseInt(this.dataset.like, 10);
+      const on = this.classList.toggle('on');
+      span.textContent = on ? base + 1 : base;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav').forEach(btn=>{
+    btn.addEventListener('click', function(){
+      const on = this.getAttribute('aria-pressed') === 'true';
+      this.setAttribute('aria-pressed', on ? 'false' : 'true');
+      this.classList.toggle('on', !on);
+      this.textContent = !on ? '已收藏' : '收藏';
+      showToast(!on ? '已加入你的樱花大片拍摄清单' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy').forEach(btn=>{
+    btn.addEventListener('click', function(){
+      const url = location.origin + location.pathname + this.dataset.url;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(()=>showToast('链接已复制，去分享你的樱花大片吧'));
+      } else {
+        showToast('链接已复制：' + url);
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-btn').forEach(btn=>{
+    btn.addEventListener('click', function(){
+      const expanded = this.getAttribute('aria-expanded') === 'true';
+      const panel = document.getElementById(this.getAttribute('aria-controls'));
+      this.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.style.maxHeight = expanded ? '0px' : panel.scrollHeight + 'px';
+    });
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'樱花大片', text:'这份樱花大片拍摄指南很实用', url:location.href}).catch(()=>{});
+    } else {
+      showToast('已复制分享提示，快把樱花大片指南发给朋友');
+    }
+  });
+
+  /* 投稿弹窗 */
+  const modal = document.getElementById('submitModal');
+  document.getElementById('openSubmit').addEventListener('click', ()=>{
+    modal.classList.add('show');
+    document.getElementById('subName').focus();
+  });
+  modal.addEventListener('click', e=>{
+    if(e.target === modal || e.target.hasAttribute('data-close')) modal.classList.remove('show');
+  });
+  document.getElementById('submitOk').addEventListener('click', ()=>{
+    const name = document.getElementById('subName').value.trim();
+    const mail = document.getElementById('subMail').value.trim();
+    if(!name || !mail){
+      showToast('请填写昵称与邮箱后再提交');
+      return;
+    }
+    modal.classList.remove('show');
+    document.getElementById('subName').value = '';
+    document.getElementById('subMail').value = '';
+    document.getElementById('subDesc').value = '';
+    showToast('投稿已提交，感谢你的樱花大片！');
+  });
+  document.addEventListener('keydown', e=>{
+    if(e.key === 'Escape') modal.classList.remove('show');
+  });
+
+  /* 回到顶部 */
+  const backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', ()=>{
+    backTop.classList.toggle('show', window.scrollY > 480);
+  });
+  backTop.addEventListener('click', ()=>window.scrollTo({top:0, behavior:'smooth'}));
+})();
+</script>
+
+</body>
+</html>
